@@ -1,1 +1,1 @@
-# java-1st-project-calculator
+# java-project
